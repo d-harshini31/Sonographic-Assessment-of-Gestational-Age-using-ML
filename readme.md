@@ -14,13 +14,13 @@
 ## SYSTEM REQUIREMENTS:
 
 ### Software Requirements:
-Platform                  		- Anaconda Navigator - Jupyter notebook
-Programing Language           	- Python
-Development Tool  	 	- Jupyter notebook
+- Platform: Anaconda Navigator - Jupyter notebook
+- Programing Language: Python
+- Development Tool: Jupyter notebook
 
 ### Hardware Requirements:
-Name of the Processor	- Intel i5
-Operating System		- Windows 7, 8 and 10 (32 and 64 bit) 
-Hard Disk Capacity	 	- 1 TB
-RAM Capacity        		- 4 GB(min)
-Domain: Machine Learning
+- Name of the Processor: Intel i5
+- Operating System:  Windows 7, 8 and 10 (32 and 64 bit) 
+- Hard Disk Capacity: 1 TB
+- RAM Capacity: 4 GB(min)
+- Domain: Machine Learning
